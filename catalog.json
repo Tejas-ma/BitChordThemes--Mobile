@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "platform": "mobile",
+  "themes": [
+    {
+      "id": "claymorphism",
+      "name": "Claymorphism",
+      "baseMode": "light",
+      "path": "themes/claymorphism/theme.bitlook"
+    },
+    {
+      "id": "wooden-vintage",
+      "name": "Wooden Vintage",
+      "baseMode": "dark",
+      "path": "themes/wooden-vintage/theme.bitlook"
+    },
+    {
+      "id": "doctor-doom",
+      "name": "Doctor Doom",
+      "baseMode": "dark",
+      "path": "themes/doctor-doom/theme.bitlook"
+    }
+  ]
+}
