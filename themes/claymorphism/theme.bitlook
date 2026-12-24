@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "claymorphism",
+  "name": "Claymorphism",
+  "platform": "mobile",
+  "baseMode": "light",
+  "cornerRadiusDp": 28,
+  "features": {
+    "useClayShadows": true,
+    "useGramophoneCover": false,
+    "useDoomSparkles": false
+  },
+  "surfaces": {
+    "background": "#F6EFEA",
+    "surface": "#FFFAF7",
+    "card": "#F2E7E1",
+    "onSurface": "#231F20",
+    "sheetScrimAlpha": 0.45,
+    "glassAlpha": 0.92,
+    "borderColor": "#FFFFFF",
+    "borderAlpha": 0.85
+  },
+  "accents": {
+    "primary": "#FF7A90",
+    "secondary": "#8B7CFF",
+    "waveformStart": "#FF7A90",
+    "waveformEnd": "#8B7CFF"
+  },
+  "systemBars": {
+    "lightStatusBarIcons": true,
+    "lightNavBarIcons": true
+  }
+}
