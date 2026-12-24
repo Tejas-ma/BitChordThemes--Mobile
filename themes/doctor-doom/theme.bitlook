@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "doctor-doom",
+  "name": "Doctor Doom",
+  "platform": "mobile",
+  "baseMode": "dark",
+  "cornerRadiusDp": 18,
+  "features": {
+    "useClayShadows": false,
+    "useGramophoneCover": false,
+    "useDoomSparkles": true
+  },
+  "surfaces": {
+    "background": "#070C0A",
+    "surface": "#0E1713",
+    "card": "#14221C",
+    "onSurface": "#E2F5EB",
+    "sheetScrimAlpha": 0.78,
+    "glassAlpha": 0.68,
+    "borderColor": "#22C55E",
+    "borderAlpha": 0.35
+  },
+  "accents": {
+    "primary": "#22C55E",
+    "secondary": "#6B7280",
+    "waveformStart": "#22C55E",
+    "waveformEnd": "#4ADE80"
+  },
+  "systemBars": {
+    "lightStatusBarIcons": false,
+    "lightNavBarIcons": false
+  }
+}
