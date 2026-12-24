@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "wooden-vintage",
+  "name": "Wooden Vintage",
+  "platform": "mobile",
+  "baseMode": "dark",
+  "cornerRadiusDp": 16,
+  "features": {
+    "useClayShadows": false,
+    "useGramophoneCover": true,
+    "useDoomSparkles": false
+  },
+  "surfaces": {
+    "background": "#2A1B12",
+    "surface": "#3A2518",
+    "card": "#4A3020",
+    "onSurface": "#F5E6D3",
+    "sheetScrimAlpha": 0.72,
+    "glassAlpha": 0.75,
+    "borderColor": "#D4A359",
+    "borderAlpha": 0.45
+  },
+  "accents": {
+    "primary": "#D4A359",
+    "secondary": "#8C5A2B",
+    "waveformStart": "#D4A359",
+    "waveformEnd": "#8C5A2B"
+  },
+  "systemBars": {
+    "lightStatusBarIcons": false,
+    "lightNavBarIcons": false
+  }
+}
